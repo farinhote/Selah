@@ -1,0 +1,8 @@
+*
+!package.json
+!build.js
+!tsconfig.json
+!server.js
+!ai.js
+!src/
+!public/

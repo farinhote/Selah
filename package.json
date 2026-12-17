@@ -1,0 +1,21 @@
+{
+  "name": "selah",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server.js",
+    "build": "node node_modules/typescript/bin/tsc --noEmit && node build.js",
+    "start": "node --env-file-if-exists=.env server.js --production",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.2",
+    "@types/react-dom": "19.1.2",
+    "typescript": "5.8.3",
+    "esbuild": "0.25.3"
+  }
+}
